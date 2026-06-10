@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daniel A. Castrodes III | Developer, Designer</title>
+  <meta name="description" content="Portfolio of Daniel A. Castrodes III - Engineering digital experiences where precision meets creativity. Developer, and Designer" />
+  
+  <!-- Google Fonts: Oxanium (Sci-Fi/Tech) & Plus Jakarta Sans (Clean/Modern sans-serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+  <!-- Blueprint Background Grid -->
+  <div class="blueprint-overlay"></div>
+
+  <!-- Header Navigation -->
+  <header class="navbar" id="global-header">
+    <div class="nav-container">
+      <a href="#hero" class="logo" id="nav-logo">
+        <span class="logo-circle"></span>
+        <span class="logo-text">DAC III</span>
+      </a>
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-links">
+          <li><a href="#about" class="nav-link" id="link-about">ABOUT</a></li>
+          <li><a href="#skills" class="nav-link" id="link-skills">SKILLS</a></li>
+          <li><a href="#stack" class="nav-link" id="link-stack">STACK</a></li>
+          <li><a href="#education" class="nav-link" id="link-education">EDUCATION</a></li>
+          <li><a href="#contact" class="nav-link" id="link-contact">CONTACT</a></li>
+        </ul>
+      </nav>
+      <button class="mobile-toggle" aria-label="Toggle menu" id="menu-toggle-btn">
+        <i class="fa-solid fa-bars-staggered"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content Wrappers -->
+  <main>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero">
+      <div class="hero-container">
+        
+        <!-- Avatar Ring Orbital -->
+        <div class="avatar-orbital">
+          <div class="orbital-ring ring-outer"></div>
+          <div class="orbital-ring ring-middle"></div>
+          <div class="orbital-ring ring-inner"></div>
+          <div class="corner-bracket top-left"></div>
+          <div class="corner-bracket top-right"></div>
+          <div class="corner-bracket bottom-left"></div>
+          <div class="corner-bracket bottom-right"></div>
+          <div class="avatar-frame">
+            <img src="assets/profile.jpg" alt="Daniel A. Castrodes III" class="avatar-img" onerror="this.src='https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=250&auto=format&fit=crop'" />
+          </div>
+        </div>
+
+        <!-- Status Badge -->
+        <div class="status-badge" id="hire-status">
+          <span class="bracket-left">[</span>
+          <span class="status-text">CURRENTLY LEARNING &middot; OPEN FOR OPPORTUNITIES</span>
+          <span class="bracket-right">]</span>
+        </div>
+
+        <!-- Developer Name -->
+        <h1 class="hero-title" id="developer-name">
+          <span class="name-first">Daniel A.</span>
+          <span class="name-last">Castrodes III</span>
+        </h1>
+
+        <!-- Developer Role Subtitles -->
+        <div class="hero-subtitle" id="developer-role">
+          <span class="role-item">DEVELOPER</span>
+          <span class="separator">/</span>
+          <span class="role-item">DESIGNER</span>
+        </div>
+
+        <!-- Elevator Pitch -->
+        <p class="hero-pitch" id="elevator-pitch">
+          Engineering digital experiences where precision meets creativity &ndash; from pixel-perfect interfaces to robust application architectures, built to outlast the hype.
+        </p>
+
+        <!-- Hero Buttons -->
+        <div class="hero-actions">
+          <a href="#education" class="btn btn-primary" id="btn-explore">EXPLORE MY WORK</a>
+          <a href="#contact" class="btn btn-outline" id="btn-contact-hero">GET IN TOUCH</a>
+        </div>
+
+
+      </div>
+    </section>
+
+    <!-- SECTION 01: ABOUT -->
+    <section class="section about-section" id="about">
+      <div class="section-container">
+        
+        <div class="section-header">
+          <span class="section-num">01 / ABOUT</span>
+          <h2 class="section-title">WHO I AM</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="about-grid">
+          
+          <!-- Code Terminal Box -->
+          <div class="about-terminal glass-panel">
+            <div class="terminal-header">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="terminal-title">profile.sh</span>
+            </div>
+            <div class="terminal-body">
+              <p class="terminal-line cmd"><span class="prompt">&gt;</span> init profile.exe</p>
+              <p class="terminal-line cmd"><span class="prompt">&gt;</span> loading: Daniel A. Castrodes III</p>
+              <p class="terminal-line response">
+                I'm a 21-year-old builder from the Philippines &ndash; part developer, part designer, and interested with crafting systems that are as beautiful on the inside as they are on the outside.
+              </p>
+              <p class="terminal-line response">
+                With a foundation in Information Technology, I bridge the gap between technical rigor and intuitive design. I don't just write code &ndash; I architect experiences, design logic, and engineer delight into every layer of a product.
+              </p>
+              <p class="terminal-line response">
+                My work lives at the intersection of purpose and aesthetics. Every interface I design is a conversation. Every application I build is a solution with soul.
+              </p>
+            </div>
+          </div>
+
+          <!-- Metrics Stats Grid -->
+          <div class="metrics-grid">
+            
+            <div class="metric-card glass-panel" id="stat-card-age">
+              <div class="metric-num"><span class="count-up" data-value="21">0</span></div>
+              <div class="metric-lbl">YEARS OLD</div>
+            </div>
+
+            <div class="metric-card glass-panel" id="stat-card-languages">
+              <div class="metric-num"><span class="count-up" data-value="4">0</span></div>
+              <div class="metric-lbl">LANGUAGES IN USE</div>
+            </div>
+
+            <div class="metric-card glass-panel" id="stat-card-disciplines">
+              <div class="metric-num"><span class="count-up" data-value="3">0</span></div>
+              <div class="metric-lbl">CORE DISCIPLINES</div>
+            </div>
+
+            <div class="metric-card glass-panel" id="stat-card-ideas">
+              <div class="metric-num">&infin;</div>
+              <div class="metric-lbl">IDEAS IN QUEUE</div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION 02: SKILLS -->
+    <section class="section skills-section" id="skills">
+      <div class="section-container">
+        
+        <div class="section-header">
+          <span class="section-num">02 / SKILLS</span>
+          <h2 class="section-title">WHAT I BUILD</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="skills-grid">
+          
+          <!-- Card 1 -->
+          <div class="skill-card glass-panel" id="skill-web">
+            <div class="skill-icon-wrapper">
+              <i class="fa-solid fa-globe skill-icon"></i>
+            </div>
+            <h3 class="skill-card-title">WEBSITE DEVELOPER</h3>
+            <p class="skill-card-desc">
+              Building responsive, performant web experiences from semantic HTML structures to complex dynamic applications &ndash; with obsessive attention to the pixel level.
+            </p>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="skill-card glass-panel" id="skill-app">
+            <div class="skill-icon-wrapper">
+              <i class="fa-solid fa-mobile-screen-button skill-icon"></i>
+            </div>
+            <h3 class="skill-card-title">APPLICATION DEVELOPER</h3>
+            <p class="skill-card-desc">
+              Designing and shipping cross-platform applications that users actually enjoy opening &ndash; architected for scale, built for reliability, optimized for speed.
+            </p>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="skill-card glass-panel" id="skill-design">
+            <div class="skill-icon-wrapper">
+              <i class="fa-solid fa-palette skill-icon"></i>
+            </div>
+            <h3 class="skill-card-title">UI/UX DESIGNER</h3>
+            <p class="skill-card-desc">
+              Translating complex problems into elegant visual solutions. I prototype, iterate, and refine until the experience feels effortless &ndash; because great UX is invisible.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION 03: TECH STACK -->
+    <section class="section stack-section" id="stack">
+      <div class="section-container">
+        
+        <div class="section-header">
+          <span class="section-num">03 / TECH STACK</span>
+          <h2 class="section-title">LANGUAGES I USE</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="stack-grid">
+          
+          <!-- Java -->
+          <div class="stack-card glass-panel" id="stack-java">
+            <div class="stack-circle java">
+              <span class="stack-abbr">JV</span>
+            </div>
+            <h3 class="stack-name">Java</h3>
+            <p class="stack-tags">OOP &bull; BACKEND &bull; ANDROID</p>
+          </div>
+
+          <!-- C++ -->
+          <div class="stack-card glass-panel" id="stack-cpp">
+            <div class="stack-circle cpp">
+              <span class="stack-abbr">C++</span>
+            </div>
+            <h3 class="stack-name">C++</h3>
+            <p class="stack-tags">SYSTEMS &bull; PERFORMANCE &bull; LOGIC</p>
+          </div>
+
+          <!-- Python -->
+          <div class="stack-card glass-panel" id="stack-python">
+            <div class="stack-circle python">
+              <span class="stack-abbr">PY</span>
+            </div>
+            <h3 class="stack-name">Python</h3>
+            <p class="stack-tags">SCRIPTING &bull; DATA &bull; AUTOMATION</p>
+          </div>
+
+          <!-- Dart -->
+          <div class="stack-card glass-panel" id="stack-dart">
+            <div class="stack-circle dart">
+              <span class="stack-abbr">DT</span>
+            </div>
+            <h3 class="stack-name">Dart</h3>
+            <p class="stack-tags">FLUTTER &bull; MOBILE &bull; CROSS-PLATFORM</p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION 04: ACADEMIC WORK / EDUCATION -->
+    <section class="section education-section" id="education">
+      <div class="section-container">
+        
+        <div class="section-header">
+          <span class="section-num">05 / ACADEMIC WORK</span>
+          <h2 class="section-title">SEMESTER OUTPUTS</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <!-- Academic Tabs -->
+        <div class="academic-tabs" id="academic-tabs-container">
+          <button class="tab-btn active" data-sem="1" id="btn-sem-1">01</button>
+          <button class="tab-btn" data-sem="2" id="btn-sem-2">02</button>
+        </div>
+
+        <!-- Outputs Projects Grid -->
+        <div class="outputs-grid" id="outputs-grid">
+          
+          <!-- Project 1: Figma Design -->
+          <div class="output-card glass-panel" data-semester="1">
+            <div class="output-img-wrapper">
+              <img src="C:\Users\Administrator\.gemini\antigravity\scratch\semester_portfolio\assets\technopic.png" alt="Figma Design Preview" class="output-img" />
+              <div class="output-hover">
+                <i class="fa-solid fa-expand"></i>
+              </div>
+            </div>
+            <div class="output-details">
+              <h3 class="output-title">Technopreneurship</h3>
+              <p class="output-desc">
+                Showcase booth for our technoprenourship project 
+              </p>
+              <div class="output-tags">
+                <span class="tag">GROUP PICTURE</span>
+                <span class="tag">BOOTH / DISPLAY</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: HCI Project Proposal -->
+          <div class="output-card glass-panel" data-semester="1">
+            <div class="output-img-wrapper">
+              <img src="C:\Users\Administrator\.gemini\antigravity\scratch\semester_portfolio\assets\naviflow.png" alt="HCI Proposal Preview" class="output-img" />
+              <div class="output-hover">
+                <i class="fa-solid fa-expand"></i>
+              </div>
+            </div>
+            <div class="output-details">
+              <h3 class="output-title">HCI/TECHNOPRENOURSHIP figma Design</h3>
+              <p class="output-desc">
+                A system proposal for programming HCI and Techno in Davao del Norte State College.
+              </p>
+              <div class="output-tags">
+                <span class="tag">GROUP PROJECT</span>
+                <span class="tag">UI/UX DESIGN</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3: OUTLINE -->
+          <div class="output-card glass-panel" data-semester="1">
+            <div class="output-img-wrapper">
+              <img src="C:\Users\Administrator\.gemini\antigravity\scratch\semester_portfolio\assets\outlinedefense.png" alt="OUTLINE DEFENSE Preview" class="output-img" />
+              <div class="output-hover">
+                <i class="fa-solid fa-expand"></i>
+              </div>
+            </div>
+            <div class="output-details">
+              <h3 class="output-title">OUTLINE DEFENSE</h3>
+              <p class="output-desc">
+                Presenting the outline for our defense.
+              </p>
+              <div class="output-tags">
+                <span class="tag">PRESENTATION</span>
+                <span class="tag">PROGRESS CHECKING</span>
+                <span class="tag">GROUP PICTURE</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4: PitayaGrade ML System -->
+          <div class="output-card glass-panel" data-semester="2">
+            <div class="output-img-wrapper">
+              <img src="C:\Users\Administrator\.gemini\antigravity\scratch\semester_portfolio\assets\capstone UI(pitayagrade).png" alt="PitayaGrade ML System" class="output-img" />
+              <div class="output-hover">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+              </div>
+            </div>
+            <div class="output-details">
+              <h3 class="output-title">PitayaGrade ML System</h3>
+              <p class="output-desc">
+                Pre-harvest quality grading and disease classification system for dragon fruit.
+              </p>
+              <div class="output-tags">
+                <span class="tag">MACHINE LEARNING</span>
+                <span class="tag">EFFICIENTNET</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 5: PhilHealth Redesign Portal -->
+          <div class="output-card glass-panel" data-semester="2">
+            <div class="output-img-wrapper">
+              <img src="C:\Users\Administrator\.gemini\antigravity\scratch\semester_portfolio\assets\hci final.png" alt="PhilHealth Portal Redesign" class="output-img" />
+              <div class="output-hover">
+                <i class="fa-solid fa-expand"></i>
+              </div>
+            </div>
+            <div class="output-details">
+              <h3 class="output-title">PhilHealth Portal Redesign</h3>
+              <p class="output-desc">
+                Clean, accessible redesign of the PhilHealth portal landing page and membership dashboard.
+              </p>
+              <div class="output-tags">
+                <span class="tag">VANILLA JS</span>
+                <span class="tag">ACCESSIBILITY</span>
+                <span class="tag">CSS GRID</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION 05: CONTACT -->
+    <section class="section contact-section" id="contact">
+      <div class="section-container">
+        
+        <div class="section-header">
+          <span class="section-num">06 / CONTACT</span>
+          <h2 class="section-title">GET IN TOUCH</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="contact-grid">
+          
+          <!-- Contact Info -->
+          <div class="contact-info-panel glass-panel">
+            <h3 class="info-title">LET'S CONNECT</h3>
+            <p class="info-desc">
+              Have a project proposal, looking to collaborate, or just want to chat about system design and ML models? Hit me up!
+            </p>
+            <ul class="contact-methods">
+              <li>
+                <i class="fa-solid fa-envelope contact-icon"></i>
+                <span class="contact-label">Email:</span>
+                <a href="castrodes.daniel@dnsc.edu.ph" class="contact-value">castrodes.daniel@dnsc.edu.ph</a>
+              </li>
+              <li>
+                <i class="fa-solid fa-location-dot contact-icon"></i>
+                <span class="contact-label">Location:</span>
+                <span class="contact-value">Davao del Norte, Philippines</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-graduation-cap contact-icon"></i>
+                <span class="contact-label">Affiliation:</span>
+                <span class="contact-value">Davao del Norte State College</span>
+              </li>
+            </ul>
+            <div class="contact-socials">
+              <a href="#" aria-label="GitHub" class="social-link-icon"><i class="fa-brands fa-github"></i></a>
+              <a href="#" aria-label="LinkedIn" class="social-link-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="#" aria-label="Figma" class="social-link-icon"><i class="fa-brands fa-figma"></i></a>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <form class="contact-form glass-panel" id="form-contact">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="input-name">NAME</label>
+                <div class="input-wrapper">
+                  <span class="input-prompt">&gt;</span>
+                  <input type="text" id="input-name" required placeholder="your name..." />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="input-email">EMAIL</label>
+                <div class="input-wrapper">
+                  <span class="input-prompt">&gt;</span>
+                  <input type="email" id="input-email" required placeholder="your email..." />
+                </div>
+              </div>
+            </div>
+            
+            <div class="form-group message-group">
+              <label for="input-message">MESSAGE</label>
+              <div class="input-wrapper">
+                <span class="input-prompt">&gt;</span>
+                <textarea id="input-message" required placeholder="state your mission..." rows="4"></textarea>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-submit" id="btn-submit-form">
+              <span class="btn-text">TRANSMIT MESSAGE</span>
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+          </form>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer Info -->
+  <footer>
+    <div class="footer-container">
+      <p class="copyright">&copy; 2026 Daniel A. Castrodes III All rights reserved. Precision-engineered in the Philippines.</p>
+      <div class="footer-status-tag">DC3</div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for Projects -->
+  <div class="project-modal" id="project-lightbox" style="display: none;">
+    <div class="modal-overlay" id="modal-overlay"></div>
+    <div class="modal-content glass-panel">
+      <button class="modal-close" id="modal-close-btn"><i class="fa-solid fa-xmark"></i></button>
+      <div class="modal-grid">
+        <div class="modal-visual">
+          <img src="" alt="Project Visual" id="modal-project-img" />
+        </div>
+        <div class="modal-text">
+          <div class="modal-header-info">
+            <span class="modal-meta" id="modal-project-meta">SEM 02 / OUTPUT 01</span>
+            <h3 class="modal-title" id="modal-project-title">Project Title</h3>
+          </div>
+          <div class="modal-body-desc">
+            <p id="modal-project-desc-long">Detailed description of the project activities will go here dynamically.</p>
+            <div class="modal-tech-list">
+              <h4 class="tech-title">TECHNOLOGY INVENTORY:</h4>
+              <div class="modal-tags" id="modal-project-tags">
+                <!-- Tags populated dynamically -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Core JavaScript -->
+  <script src="index.js"></script>
+</body>
+</html>
